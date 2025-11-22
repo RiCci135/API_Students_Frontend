@@ -1,0 +1,29 @@
+.table th {
+  border-top: none;
+  font-weight: 600;
+}
+
+.card {
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  border: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.btn {
+  border-radius: 0.375rem;
+}
+
+.form-control, .form-select {
+  border-radius: 0.375rem;
+}
+
+.badge {
+  font-size: 0.875em;
+}
+
+.table-responsive {
+  border-radius: 0.375rem;
+}
+
+.navbar-brand {
+  font-weight: 600;
+}
